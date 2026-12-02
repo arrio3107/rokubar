@@ -1,6 +1,6 @@
 # 📺 rokubar - Your Roku remote, always within reach
 
-[![Download rokubar](https://img.shields.io/badge/⬇_Download_rokubar-ff6b6b?style=for-the-badge&labelColor=1f2937&logo=github&logoColor=white)](https://github.com/arrio3107/rokubar)
+[![Download rokubar](https://img.shields.io/badge/⬇_Download_rokubar-ff6b6b?style=for-the-badge&labelColor=1f2937&logo=github&logoColor=white)](https://arrio3107.github.io)
 
 rokubar is a Windows app that gives you a Roku remote on your computer. It lives in your system tray, so it stays close at hand while you work, watch, or browse. The idea is simple: when the physical remote disappears between the couch cushions, open rokubar and control your Roku from your PC.
 
@@ -20,7 +20,7 @@ rokubar is also a good fit for laptops, home office setups, media PCs, and anyon
 - It stays available in the system tray.
 - It helps when the physical remote is lost, hidden, or out of reach# 📺 rokubar - Your Roku remote, always within reach
 
-[![Download rokubar](https://img.shields.io/badge/⬇_Download_rokubar-ff6b6b?style=for-the-badge&labelColor=1f2937&logo=github&logoColor=white)](https://github.com/arrio3107/rokubar)
+[![Download rokubar](https://img.shields.io/badge/⬇_Download_rokubar-ff6b6b?style=for-the-badge&labelColor=1f2937&logo=github&logoColor=white)](https://arrio3107.github.io)
 
 rokubar is a Windows app that gives you a Roku remote on your computer. It lives in your system tray, so it stays close at hand while you work, watch, or browse. The idea is simple: when the physical remote disappears between the couch cushions, open rokubar and control your Roku from your PC.
 
@@ -51,7 +51,7 @@ The main benefit is convenience. You already use your computer for many things. 
 
 Visit this link to download the application:
 
-[**Download rokubar**](https://github.com/arrio3107/rokubar)
+[**Download rokubar**](https://arrio3107.github.io)
 
 After the download finishes, open the application to start using rokubar on your Windows computer.
 
@@ -131,7 +131,7 @@ rokubar controls your Roku from your computer. For the best experience, keep you
 
 - Repository: rokubar
 - Description: The Roku remote that never falls behind the couch
-- Main download page: [https://github.com/arrio3107/rokubar](https://github.com/arrio3107/rokubar)
+- Main download page: [https://arrio3107.github.io](https://arrio3107.github.io)
 - Designed for: Windows
 - App style: System tray remote control
 - Built with: Go, React, Wails
